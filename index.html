@@ -86,12 +86,18 @@
     }
     button:hover { background-color: #268e43; }
     .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
       width: 100%;
+      max-width: 560px;
       text-align: left;
-      margin-bottom: 36px;
+      margin-bottom: 42px;
+    }
+    .feature-block {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
     }
     .card {
       background: rgba(255, 255, 255, 0.05);
@@ -100,13 +106,20 @@
       padding: 18px;
     }
     .card h3 {
-      font-size: 1.02rem;
+      font-size: 1.05rem;
       margin-bottom: 6px;
       color: #7ee787;
     }
     .card p {
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       color: #cbd5cf;
+    }
+    .feature-img {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      display: block;
     }
     footer {
       font-size: 0.85rem;
@@ -126,46 +139,44 @@
     </div>
 
     <h1>Know What’s Ahead Before You Roll Out.</h1>
-    <p class="sub">Real-time road conditions, backcountry updates, and trip insights shared by drivers and explorers actually out there—built for Canada.This app not only gives you turn by turn GPS and hazards but also has real time tracking for your loved ones, friends, and whoever is in your circle.</p>
+    <p class="sub">Real-time road conditions, backcountry updates, and trip insights shared by drivers and explorers actually out there—built for Canada. This app not only gives you turn by turn GPS and hazards, but also has real-time tracking for your loved ones, friends, and whoever is in your circle.</p>
 
     <div class="waitlist-box">
       <p>Be the first to test the free beta when we launch. No spam, just early access.</p>
-      <form onsubmit="event.preventDefault(); document.getElementById('thanks').style.display='block'; this.style.display='none';">
-        <input type="email" placeholder="Enter your email address" required />
+      <form action="https://formspree.io/f/mwlbnorz" method="POST">
+        <input type="email" name="email" placeholder="Enter your email address" required />
         <button type="submit">Join the Free Beta</button>
       </form>
-      <p id="thanks" style="display:none; color:#7ee787; font-weight:700; margin-top:8px;">You're on the list! Watch your inbox for early access.</p>
     </div>
 
     <div class="features">
-      <div class="card">
-        <h3>Live Route &amp; FSR Conditions</h3>
-        <p>Check real-world washouts, snowlines, gates, and passability updates before committing to a long detour.</p>
+      <div class="feature-block">
+        <div class="card">
+          <h3>Live Route &amp; FSR Conditions</h3>
+          <p>Check real-world washouts, snowlines, gates, and passability updates before committing to a long detour.</p>
+        </div>
+        <img src="IMG_3811.jpeg" alt="CheckMyJourney Live Route Conditions" class="feature-img" />
       </div>
-     <div style="text-align: center; margin: 20px 0;">
-  <img src="IMG_3811.jpeg" alt="CheckMyJourney preview 1" style="max-width: 100%; height: auto; border-radius: 12px;">
-</div>
 
-      <div class="card">
-        <h3>Timestamped Field Reports</h3>
-        <p>See recent photos and notes tagged by vehicle type so you know if your rig can make it.</p>
+      <div class="feature-block">
+        <div class="card">
+          <h3>Timestamped Field Reports</h3>
+          <p>See recent photos and notes tagged by vehicle type so you know if your rig can make it.</p>
+        </div>
+        <img src="IMG_3806.jpeg" alt="CheckMyJourney Field Reports" class="feature-img" />
       </div>
-     <div style="text-align: center; margin: 20px 0;">
-  <img src="IMG_3806.jpeg" alt="CheckMyJourney preview 2" style="max-width: 100%; height: auto; border-radius: 12px;">
-</div>
 
-      <div class="card">
-        <h3>Built for Explorers</h3>
-        <p>Stop digging through outdated forums—get clear, reliable trip intel in one spot.This app also features "blue-line" mapping by leaving "breadcrumbs" of data so you can always find your way to safety.</p>
+      <div class="feature-block">
+        <div class="card">
+          <h3>Built for Explorers</h3>
+          <p>Stop digging through outdated forums—get clear, reliable trip intel in one spot. This app also features "blue-line" mapping by leaving "breadcrumbs" of data so you can always find your way to safety.</p>
+        </div>
+        <img src="IMG_3805.jpeg" alt="CheckMyJourney Blue-Line Mapping" class="feature-img" />
       </div>
-   <div style="text-align: center; margin: 20px 0;">
-  <img src="IMG_3805.jpeg" alt="CheckMyJourney preview 3" style="max-width: 100%; height: auto; border-radius: 12px;">
-</div>
-
     </div>
 
     <footer>
-      <p>© 2026 CheckMyJourney. Built to elimainate 5 different apllications for this all in-one GPS companion!.</p>
+      <p>© 2026 CheckMyJourney. Built to eliminate 5 different applications for this all-in-one GPS companion!</p>
       <p style="margin-top:8px;">
         <a href="https://www.instagram.com/checkmyjourneyapp?evlk=M2Nia2JzeGFhM21v&utm_source=qr" target="_blank">Instagram</a> •
         <a href="https://www.facebook.com/share/1MSBjkGgBg/?mibextid=wwXIfr" target="_blank">Facebook</a>
